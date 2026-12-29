@@ -22,6 +22,9 @@ palavras que aparecem nos guias. Leva 5 minutos.
 
 Quer só as skills? Estão todas em [Skills que eu uso](skills/), com o comando de cada uma.
 
+Ficou com dúvida sobre preço, plano ou qual IA usar? Respondo no [blog](https://feoliveira.com.br/blog/), que também
+tem um [guia do Claude Code para quem não é técnico](https://feoliveira.com.br/guias/claude-code/).
+
 ## Mapa dos vídeos
 
 O mais novo fica em cima.
